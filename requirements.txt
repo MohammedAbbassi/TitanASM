@@ -1,0 +1,5 @@
+requests
+dnspython
+rich
+colorama
+tabulate

@@ -1,0 +1,88 @@
+
+        <html>
+        <head>
+            <title>TitanASM Report</title>
+            <style>
+                body { font-family: Arial, sans-serif; margin: 20px; }
+                table { border-collapse: collapse; width: 100%; }
+                th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+                th { background-color: #f2f2f2; }
+                .high { color: red; font-weight: bold; }
+                .medium { color: orange; font-weight: bold; }
+                .low { color: green; font-weight: bold; }
+                .dim { color: #888; }
+                .note { font-style: italic; color: #666; margin-bottom: 20px; }
+            </style>
+        </head>
+        <body>
+            <h1>TitanASM - Attack Surface Report</h1>
+            <h2>Executive Summary</h2>
+            <p>Total Assets: 5</p>
+            <p class="note">Unconfirmed ports indicate network reachability only and do not represent validated service exposure.</p>
+            
+            <h2>Asset Details</h2>
+            <table>
+                <tr>
+                    <th>Target</th>
+                    <th>IP</th>
+                    <th>Context</th>
+                    <th>Risk Level</th>
+                    <th>Confirmed Ports</th>
+                    <th>Unconfirmed Ports (Potential FPs)</th>
+                    <th>Issues</th>
+                </tr>
+        
+                <tr>
+                    <td>cloudflare.com</td>
+                    <td>104.16.132.229</td>
+                    <td>Shared Infrastructure</td>
+                    <td class="medium">Medium</td>
+                    <td>80, 443, 8080, 8443</td>
+                    <td class="dim">139, 1433</td>
+                    <td>Unvalidated Reachable Port: 139 (Potential FP), Unvalidated Reachable Port: 1433 (Potential FP), Missing 1 Security Headers (http://cloudflare.com:80), Missing 1 Security Headers (https://cloudflare.com:443), Missing 1 Security Headers (http://cloudflare.com:8080), Missing 1 Security Headers (https://cloudflare.com:8443)</td>
+                </tr>
+            
+                <tr>
+                    <td>scanme.nmap.org</td>
+                    <td>45.33.32.156</td>
+                    <td></td>
+                    <td class="medium">Medium</td>
+                    <td>22, 80</td>
+                    <td class="dim">135</td>
+                    <td>Unvalidated Reachable Port: 135 (Potential FP), Unencrypted HTTP Service, Missing 5 Security Headers (http://scanme.nmap.org:80)</td>
+                </tr>
+            
+                <tr>
+                    <td>facebook.com</td>
+                    <td>31.13.69.35</td>
+                    <td>Shared Infrastructure</td>
+                    <td class="low">Low</td>
+                    <td>80, 443</td>
+                    <td class="dim">135</td>
+                    <td>Unvalidated Reachable Port: 135 (Potential FP)</td>
+                </tr>
+            
+                <tr>
+                    <td>youtube.com</td>
+                    <td>172.217.18.110</td>
+                    <td>Shared Infrastructure</td>
+                    <td class="low">Low</td>
+                    <td>80, 443</td>
+                    <td class="dim"></td>
+                    <td></td>
+                </tr>
+            
+                <tr>
+                    <td>tayara.tn</td>
+                    <td>172.67.69.57</td>
+                    <td>Shared Infrastructure</td>
+                    <td class="medium">Medium</td>
+                    <td>80, 443, 8443</td>
+                    <td class="dim">5900, 6379, 8080</td>
+                    <td>Unvalidated Reachable Port: 5900 (Potential FP), Unvalidated Reachable Port: 6379 (Potential FP), Unvalidated Reachable Port: 8080 (Potential FP), Missing 4 Security Headers (http://tayara.tn:80), Missing 4 Security Headers (https://tayara.tn:443), Missing 4 Security Headers (https://tayara.tn:8443)</td>
+                </tr>
+            
+            </table>
+        </body>
+        </html>
+        

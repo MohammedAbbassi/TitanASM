@@ -1,0 +1,802 @@
+[
+    {
+        "target": "cloudflare.com",
+        "type": "domain",
+        "ip": "104.16.132.229",
+        "context": "Shared Infrastructure",
+        "dns": {
+            "A": [
+                "104.16.132.229",
+                "104.16.133.229"
+            ],
+            "AAAA": [
+                "2606:4700::6810:85e5",
+                "2606:4700::6810:84e5"
+            ],
+            "MX": [
+                "10 mxa.global.inbound.cf-emailsecurity.net.",
+                "10 mxb.global.inbound.cf-emailsecurity.net.",
+                "5 mxa-canary.global.inbound.cf-emailsecurity.net.",
+                "5 mxb-canary.global.inbound.cf-emailsecurity.net."
+            ],
+            "NS": [
+                "ns4.cloudflare.com.",
+                "ns3.cloudflare.com.",
+                "ns7.cloudflare.com.",
+                "ns6.cloudflare.com.",
+                "ns5.cloudflare.com."
+            ],
+            "TXT": [
+                "\"stripe-verification=5096d01ff2cf194285dd51cae18f24fa9c26dc928cebac3636d462b4c6925623\"",
+                "\"ZOOM_verify_7LFBvOO9SIigypFG2xRlMA\"",
+                "\"_saml-domain-challenge.2dc00405-79cd-457b-b288-a119c6f0c7b7.71996d53-d178-4ba9-bef4-7f7e46edab74.cloudflare.com=1c8736fd-84b2-4197-985f-3fb2852f2457\"",
+                "\"logmein-verification-code=b3433c86-3823-4808-8a7e-58042469f654\"",
+                "\"google-site-verification=C7thfNeXVahkVhniiqTI1iSVnElKR_kBBtnEHkeGDlo\"",
+                "\"_wkjc0fot0d7qrvrdt78bxkj2e2o67d2\"",
+                "\"v=spf1 ip4:199.15.212.0/22 ip4:173.245.48.0/20 include:_spf.google.com include:spf1.mcsv.net include:spf.mandrillapp.com include:mail.zendesk.com include:stspg-customer.com include:_spf.salesforce.com -all\"",
+                "\"miro-verification=bdd7dfa0a49adfb43ad6ddfaf797633246c07356\"",
+                "\"uber-domain-verification=58086039-150a-42a4-a4be-b4032921aa0f\"",
+                "\"onetrust-domain-verification=bd5cd08a1e9644799fdb98ed7d60c9cb\"",
+                "\"MS=ms70274184\"",
+                "\"asv=894f6d1f9f83bcf44e4b1bc40bc1c4aa\"",
+                "\"drift-domain-verification=f037808a26ae8b25bc13b1f1f2b4c3e0f78c03e67f24cefdd4ec520efa8e719f\"",
+                "\"canva-site-verification=oOyaVnHC-OiFoR1BPvetNA\"",
+                "\"status-page-domain-verification=r14frwljwbxs\"",
+                "\"apple-domain-verification=DNnWJoArJobFJKhJ\"",
+                "\"facebook-domain-verification=h9mm6zopj6p2po54woa16m5bskm6oo\"",
+                "\"stripe-verification=bf1a94e6b16ace2502a4a7fff574a25c8a45291054960c883c59be39d1788db9\"",
+                "\"atlassian-domain-verification=WxxKyN9aLnjEsoOjUYI6T0bb5vcqmKzaIkC9Rx2QkNb751G3LL/cus8/ZDOgh8xB\"",
+                "\"cisco-ci-domain-verification=27e926884619804ef987ae4aa1c4168f6b152ada84f4c8bfc74eb2bd2912ad72\"",
+                "\"_neqmkgaq1lq9it5s8qmetrhbnu121wb\"",
+                "\"docker-verification=c578e21c-34fb-4474-9b90-d55ee4cba10c\"",
+                "\"creatopy-domain-verification=97d2ca50-9b6f-4a21-9bdb-fbb630e4cec7\"",
+                "\"liveramp-site-verification=EhH1MqgwbndTWl1AN64hOTKz7hc1s80yUpchLbgpfY0\"",
+                "\"google-site-verification=ZdlQZLBBAPkxeFTCM1rpiB_ibtGff_JF5KllNKwDR9I\""
+            ]
+        },
+        "ports": [
+            {
+                "port": 80,
+                "state": "Confirmed",
+                "service": "HTTP/S",
+                "banner": "Status: 200 Server: cloudflare"
+            },
+            {
+                "port": 139,
+                "state": "Unvalidated",
+                "service": "Unknown",
+                "banner": null
+            },
+            {
+                "port": 443,
+                "state": "Confirmed",
+                "service": "HTTP/S",
+                "banner": "Status: 200 Server: cloudflare"
+            },
+            {
+                "port": 1433,
+                "state": "Unvalidated",
+                "service": "Unknown",
+                "banner": null
+            },
+            {
+                "port": 8080,
+                "state": "Confirmed",
+                "service": "HTTP/S",
+                "banner": "Status: 200 Server: cloudflare"
+            },
+            {
+                "port": 8443,
+                "state": "Confirmed",
+                "service": "HTTP/S",
+                "banner": "Status: 200 Server: cloudflare"
+            }
+        ],
+        "web": [
+            {
+                "url": "http://cloudflare.com:80",
+                "scheme": "http",
+                "headers": {
+                    "Date": "Mon, 09 Feb 2026 18:53:48 GMT",
+                    "Content-Type": "text/html; charset=utf-8",
+                    "Transfer-Encoding": "chunked",
+                    "Connection": "keep-alive",
+                    "Content-Encoding": "gzip",
+                    "Set-Cookie": "_cfms_willow=enable; Max-Age=1209600; path=/; domain=.www.cloudflare.com; SameSite=Strict; Secure, _ga=GA1.1.08984b5f-aa14-4dfb-a547-8eeb725b7579; Domain=.cloudflare.com; Expires=Tue, 09 Mar 2027 18:53:48 GMT; Path=/, cfz_google-analytics_v4={\"nzcr_ga4\":{\"v\":\"08984b5f-aa14-4dfb-a547-8eeb725b7579\",\"e\":1804618428295}}; Domain=.cloudflare.com; Expires=Tue Mar 09 2027 18:53:48 GMT+0000 (Coordinated Universal Time); HttpOnly; SameSite=Lax; Path=/; Secure, cfz_adobe={\"MsVJ_ecid\":{\"v\":\"CiY0MTg3NDg1NzM3MzE3OTIzNDgxNDM3NDIwNzc3MjA2OTQ3MTY2MlIOCJTpgp7EMyoDVkE2MALwAZTpgp7EMw==\",\"e\":1804791228494}}; Domain=.cloudflare.com; Expires=Thu Mar 11 2027 18:53:48 GMT+0000 (Coordinated Universal Time); HttpOnly; SameSite=Lax; Path=/; Secure, kndctr_8AD56F28618A50850A495FB6_AdobeOrg_identity=CiY0MTg3NDg1NzM3MzE3OTIzNDgxNDM3NDIwNzc3MjA2OTQ3MTY2MlIOCJTpgp7EMyoDVkE2MALwAZTpgp7EMw==; Domain=.cloudflare.com; Expires=Thu, 11 Mar 2027 18:53:48 GMT; Path=/; Secure; SameSite=Lax, __cf_bm=esnnIZ1DMGqCFLyCoeUubIYJh3d8Djc5i7bRrUCJyTI-1770663228-1.0.1.1-9j3Z6ibR.Z80yoomxkMo2KYO_OVnNxkVkpTzn8ceN7b.hp6j5jSnPpv_7nmuIJQF4DiVpTW_NoQKiJE2thC5ojdewbFY2Tb9N_YgBxwXyhKMWrTaSCVkd2rJa_.i8vEq; path=/; expires=Mon, 09-Feb-26 19:23:48 GMT; domain=.www.cloudflare.com; HttpOnly; Secure; SameSite=None",
+                    "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+                    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+                    "Referrer-Policy": "strict-origin-when-cross-origin",
+                    "X-Content-Type-Options": "nosniff",
+                    "X-Frame-Options": "SAMEORIGIN",
+                    "X-XSS-Protection": "1; mode=block",
+                    "x-RM": "GW",
+                    "Report-To": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v4?s=DGaEqi2zP%2FPcuxJO0rji9p0LVGBAuao%2FWIaUUHtz0xCAJmf6aDWdNf7JKWPgPRhFB2GFEEeoH7Ox%2FD1%2FjbrGLv%2Fp1OaQuaFlssS7rDci699cYKu2R0zwInVO6TnmXdD0N1ofDg%3D%3D\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+                    "NEL": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+                    "Vary": "Accept-Encoding",
+                    "Server": "cloudflare",
+                    "CF-RAY": "9cb5925889575bcc-TUN",
+                    "alt-svc": "h3=\":443\"; ma=86400"
+                },
+                "missing_headers": [
+                    "Content-Security-Policy"
+                ],
+                "ssl_info": null,
+                "status_code": 200,
+                "redirect_history": [
+                    301
+                ]
+            },
+            {
+                "url": "https://cloudflare.com:443",
+                "scheme": "https",
+                "headers": {
+                    "Date": "Mon, 09 Feb 2026 18:53:49 GMT",
+                    "Content-Type": "text/html; charset=utf-8",
+                    "Transfer-Encoding": "chunked",
+                    "Connection": "keep-alive",
+                    "Content-Encoding": "gzip",
+                    "Set-Cookie": "_cfms_willow=enable; Max-Age=1209600; path=/; domain=.www.cloudflare.com; SameSite=Strict; Secure, _ga=GA1.1.382ed007-e6bf-4dd6-a01f-79a5f0892b57; Domain=.cloudflare.com; Expires=Tue, 09 Mar 2027 18:53:49 GMT; Path=/, cfz_google-analytics_v4={\"nzcr_ga4\":{\"v\":\"382ed007-e6bf-4dd6-a01f-79a5f0892b57\",\"e\":1804618429034}}; Domain=.cloudflare.com; Expires=Tue Mar 09 2027 18:53:49 GMT+0000 (Coordinated Universal Time); HttpOnly; SameSite=Lax; Path=/; Secure, cfz_adobe={\"MsVJ_ecid\":{\"v\":\"CiY0OTkxOTExOTEwNjY0NzgzNTQwMDA1ODM2NzY3MTI1ODE1NDU3NVIOCJnvgp7EMyoDVkE2MALwAZnvgp7EMw==\",\"e\":1804791229216}}; Domain=.cloudflare.com; Expires=Thu Mar 11 2027 18:53:49 GMT+0000 (Coordinated Universal Time); HttpOnly; SameSite=Lax; Path=/; Secure, kndctr_8AD56F28618A50850A495FB6_AdobeOrg_identity=CiY0OTkxOTExOTEwNjY0NzgzNTQwMDA1ODM2NzY3MTI1ODE1NDU3NVIOCJnvgp7EMyoDVkE2MALwAZnvgp7EMw==; Domain=.cloudflare.com; Expires=Thu, 11 Mar 2027 18:53:49 GMT; Path=/; Secure; SameSite=Lax, __cf_bm=kroSS0rVjz4Cr5RwQ95WERjsIwL0ath0qmYyLCO9RDc-1770663229-1.0.1.1-22SpvP2YmRTTWJuuzWes5njCyShkNE.RHXErKAZZ0vEG7dzXOglXobA2hPpxqC1SwiymseN2IP_C_4U_zQ3j82h1YR9Vbt2z8ouGWLTEJDoqhkzf3qHqFXzFXs8BAHL5; path=/; expires=Mon, 09-Feb-26 19:23:49 GMT; domain=.www.cloudflare.com; HttpOnly; Secure; SameSite=None",
+                    "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+                    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+                    "Referrer-Policy": "strict-origin-when-cross-origin",
+                    "X-Content-Type-Options": "nosniff",
+                    "X-Frame-Options": "SAMEORIGIN",
+                    "X-XSS-Protection": "1; mode=block",
+                    "x-RM": "GW",
+                    "Report-To": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v4?s=cOHBEUpqz48HDyl%2Frhm9%2FqDn3x6E5ykkVi%2BSOsiwgjXf1GApr5qR5erSBeGKb2p%2FGb%2BpvwnztujMxGMbqQ8brFrUn29o6I557mOBkYMbyF3NovFlgoU5KG9w2e87Mb7AjoyEYA%3D%3D\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+                    "NEL": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+                    "Vary": "Accept-Encoding",
+                    "Server": "cloudflare",
+                    "CF-RAY": "9cb5925d1aec5bcb-TUN",
+                    "alt-svc": "h3=\":443\"; ma=86400"
+                },
+                "missing_headers": [
+                    "Content-Security-Policy"
+                ],
+                "ssl_info": {
+                    "version": "TLSv1.3",
+                    "cipher": [
+                        "TLS_AES_256_GCM_SHA384",
+                        "TLSv1.3",
+                        256
+                    ]
+                },
+                "status_code": 200,
+                "redirect_history": [
+                    301
+                ]
+            },
+            {
+                "url": "http://cloudflare.com:8080",
+                "scheme": "http",
+                "headers": {
+                    "Date": "Mon, 09 Feb 2026 18:53:50 GMT",
+                    "Content-Type": "text/html; charset=utf-8",
+                    "Transfer-Encoding": "chunked",
+                    "Connection": "keep-alive",
+                    "Content-Encoding": "gzip",
+                    "Set-Cookie": "_cfms_willow=enable; Max-Age=1209600; path=/; domain=.www.cloudflare.com; SameSite=Strict; Secure, _ga=GA1.1.2497026f-cb88-4ac7-bc02-92db6379bd95; Domain=.cloudflare.com; Expires=Tue, 09 Mar 2027 18:53:49 GMT; Path=/, cfz_google-analytics_v4={\"nzcr_ga4\":{\"v\":\"2497026f-cb88-4ac7-bc02-92db6379bd95\",\"e\":1804618429838}}; Domain=.cloudflare.com; Expires=Tue Mar 09 2027 18:53:49 GMT+0000 (Coordinated Universal Time); HttpOnly; SameSite=Lax; Path=/; Secure, cfz_adobe={\"MsVJ_ecid\":{\"v\":\"CiYwMTk0NDU1OTg1Nzg1NjA3MDQzODg2NTg1MjMwNzYyOTI1MTAwNFIOCKn1gp7EMyoDVkE2MALwAan1gp7EMw==\",\"e\":1804791229992}}; Domain=.cloudflare.com; Expires=Thu Mar 11 2027 18:53:49 GMT+0000 (Coordinated Universal Time); HttpOnly; SameSite=Lax; Path=/; Secure, kndctr_8AD56F28618A50850A495FB6_AdobeOrg_identity=CiYwMTk0NDU1OTg1Nzg1NjA3MDQzODg2NTg1MjMwNzYyOTI1MTAwNFIOCKn1gp7EMyoDVkE2MALwAan1gp7EMw==; Domain=.cloudflare.com; Expires=Thu, 11 Mar 2027 18:53:49 GMT; Path=/; Secure; SameSite=Lax, __cf_bm=qI.09LshF07Jlp6hMPgRp3Vug01312gI4speDC0A.OE-1770663230-1.0.1.1-wXjfik2f2d1X5ZkWVf235sezvFR1Ck6xW8RDMJ8xtyjNOixHhOfzd1UiIZBPhs8kARxfQHse_zZ41LBShbpTVGTrDPIezERrpUvOC9Q3Jw6xI7kU6vHn3g.hqhpPcxv6; path=/; expires=Mon, 09-Feb-26 19:23:50 GMT; domain=.www.cloudflare.com; HttpOnly; Secure; SameSite=None",
+                    "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+                    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+                    "Referrer-Policy": "strict-origin-when-cross-origin",
+                    "X-Content-Type-Options": "nosniff",
+                    "X-Frame-Options": "SAMEORIGIN",
+                    "X-XSS-Protection": "1; mode=block",
+                    "x-RM": "GW",
+                    "Report-To": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v4?s=eh2mbaCsBB17wfdxzt1WsUnRd4MvpVFja6nylXZC%2Fh2tSDY6D3%2F7JVFrmMksUxisJIsSsoo%2FBIxohmskV5qgvfbb0M4Im%2F5CcuNMkJFt%2FMGq8CHI68AS7uBp57QYU%2FSvJG40AQ%3D%3D\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+                    "NEL": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+                    "Vary": "Accept-Encoding",
+                    "Server": "cloudflare",
+                    "CF-RAY": "9cb5926238085bc9-TUN",
+                    "alt-svc": "h3=\":443\"; ma=86400"
+                },
+                "missing_headers": [
+                    "Content-Security-Policy"
+                ],
+                "ssl_info": null,
+                "status_code": 200,
+                "redirect_history": [
+                    301
+                ]
+            },
+            {
+                "url": "https://cloudflare.com:8443",
+                "scheme": "https",
+                "headers": {
+                    "Date": "Mon, 09 Feb 2026 18:53:50 GMT",
+                    "Content-Type": "text/html; charset=utf-8",
+                    "Transfer-Encoding": "chunked",
+                    "Connection": "keep-alive",
+                    "Content-Encoding": "gzip",
+                    "Set-Cookie": "_cfms_willow=enable; Max-Age=1209600; path=/; domain=.www.cloudflare.com; SameSite=Strict; Secure, _ga=GA1.1.44c442c6-a3ed-47ee-839c-94ac3346413c; Domain=.cloudflare.com; Expires=Tue, 09 Mar 2027 18:53:50 GMT; Path=/, cfz_google-analytics_v4={\"nzcr_ga4\":{\"v\":\"44c442c6-a3ed-47ee-839c-94ac3346413c\",\"e\":1804618430612}}; Domain=.cloudflare.com; Expires=Tue Mar 09 2027 18:53:50 GMT+0000 (Coordinated Universal Time); HttpOnly; SameSite=Lax; Path=/; Secure, cfz_adobe={\"MsVJ_ecid\":{\"v\":\"CiY1MDA1NDM5NDM5NjQ0MDA4NDkyNjc5MzI1MjA4ODQ5NDU1NzQ4MVIOCKn7gp7EMyoDVkE2MALwAan7gp7EMw==\",\"e\":1804791230764}}; Domain=.cloudflare.com; Expires=Thu Mar 11 2027 18:53:50 GMT+0000 (Coordinated Universal Time); HttpOnly; SameSite=Lax; Path=/; Secure, kndctr_8AD56F28618A50850A495FB6_AdobeOrg_identity=CiY1MDA1NDM5NDM5NjQ0MDA4NDkyNjc5MzI1MjA4ODQ5NDU1NzQ4MVIOCKn7gp7EMyoDVkE2MALwAan7gp7EMw==; Domain=.cloudflare.com; Expires=Thu, 11 Mar 2027 18:53:50 GMT; Path=/; Secure; SameSite=Lax, __cf_bm=56aSObvWoNtn2LygTliYaKLEyXvhS0OqpO4_F3jNJnw-1770663230-1.0.1.1-hlLBniF6eRhiON1hZ2iGtsXoC3cMrQPLx1d2hDyYunuU232MZ_ZMwTXMnqV3CaqQxUCH1XWbV50OYYEy5FA_AiwSOfbynwDtKs7Cr9BRctL8RNWmBwTAT3DaoZJgY4LF; path=/; expires=Mon, 09-Feb-26 19:23:50 GMT; domain=.www.cloudflare.com; HttpOnly; Secure; SameSite=None",
+                    "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+                    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+                    "Referrer-Policy": "strict-origin-when-cross-origin",
+                    "X-Content-Type-Options": "nosniff",
+                    "X-Frame-Options": "SAMEORIGIN",
+                    "X-XSS-Protection": "1; mode=block",
+                    "x-RM": "GW",
+                    "Report-To": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v4?s=UtH%2FX9yJbFBoMn1539o6jS0u0vrwGykLlvggmrHxMtxW7bHDtJU0CEMuYEroJprJ6ijXmTkfM0Jp2%2FqC%2FVGyP0ZKfi6NpMWtW3jbmeXh%2BiDuikfi60iCEd6qdmi60H3ECgtWtA%3D%3D\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+                    "NEL": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+                    "Vary": "Accept-Encoding",
+                    "Server": "cloudflare",
+                    "CF-RAY": "9cb59266efbe5bca-TUN",
+                    "alt-svc": "h3=\":443\"; ma=86400"
+                },
+                "missing_headers": [
+                    "Content-Security-Policy"
+                ],
+                "ssl_info": {
+                    "version": "TLSv1.3",
+                    "cipher": [
+                        "TLS_AES_256_GCM_SHA384",
+                        "TLSv1.3",
+                        256
+                    ]
+                },
+                "status_code": 200,
+                "redirect_history": [
+                    301
+                ]
+            }
+        ],
+        "risk": {
+            "score": 28,
+            "level": "Medium",
+            "reasons": [
+                "Unvalidated Reachable Port: 139 (Potential FP)",
+                "Unvalidated Reachable Port: 1433 (Potential FP)",
+                "Missing 1 Security Headers (http://cloudflare.com:80)",
+                "Missing 1 Security Headers (https://cloudflare.com:443)",
+                "Missing 1 Security Headers (http://cloudflare.com:8080)",
+                "Missing 1 Security Headers (https://cloudflare.com:8443)"
+            ]
+        }
+    },
+    {
+        "target": "scanme.nmap.org",
+        "type": "domain",
+        "ip": "45.33.32.156",
+        "context": null,
+        "dns": {
+            "A": [
+                "45.33.32.156"
+            ],
+            "AAAA": [
+                "2600:3c01::f03c:91ff:fe18:bb2f"
+            ]
+        },
+        "ports": [
+            {
+                "port": 22,
+                "state": "Confirmed",
+                "service": "Unknown",
+                "banner": "SSH-2.0-OpenSSH_6.6.1p1 Ubuntu-2ubuntu2.13"
+            },
+            {
+                "port": 80,
+                "state": "Confirmed",
+                "service": "HTTP/S",
+                "banner": "Status: 200 Server: Apache/2.4.7 (Ubuntu)"
+            },
+            {
+                "port": 135,
+                "state": "Unvalidated",
+                "service": "Unknown",
+                "banner": null
+            }
+        ],
+        "web": [
+            {
+                "url": "http://scanme.nmap.org:80",
+                "scheme": "http",
+                "headers": {
+                    "Date": "Mon, 09 Feb 2026 19:01:29 GMT",
+                    "Server": "Apache/2.4.7 (Ubuntu)",
+                    "Accept-Ranges": "bytes",
+                    "Vary": "Accept-Encoding",
+                    "Content-Encoding": "gzip",
+                    "Content-Length": "2068",
+                    "Keep-Alive": "timeout=5, max=100",
+                    "Connection": "Keep-Alive",
+                    "Content-Type": "text/html"
+                },
+                "missing_headers": [
+                    "Strict-Transport-Security",
+                    "Content-Security-Policy",
+                    "X-Frame-Options",
+                    "X-Content-Type-Options",
+                    "X-XSS-Protection"
+                ],
+                "ssl_info": null,
+                "status_code": 200,
+                "redirect_history": []
+            }
+        ],
+        "risk": {
+            "score": 40,
+            "level": "Medium",
+            "reasons": [
+                "Unvalidated Reachable Port: 135 (Potential FP)",
+                "Unencrypted HTTP Service",
+                "Missing 5 Security Headers (http://scanme.nmap.org:80)"
+            ]
+        }
+    },
+    {
+        "target": "facebook.com",
+        "type": "domain",
+        "ip": "31.13.69.35",
+        "context": "Shared Infrastructure",
+        "dns": {
+            "A": [
+                "31.13.69.35"
+            ],
+            "AAAA": [
+                "2a03:2880:f160:82:face:b00c:0:25de"
+            ],
+            "MX": [
+                "10 smtpin.vvv.facebook.com."
+            ],
+            "NS": [
+                "a.ns.facebook.com.",
+                "c.ns.facebook.com.",
+                "b.ns.facebook.com.",
+                "d.ns.facebook.com."
+            ],
+            "TXT": [
+                "\"facebook-domain-verification=y7isfmi3kzyg1r4wophh9vyb6pgbda\"",
+                "\"google-site-verification=sK6uY9x7eaMoEMfn3OILqwTFYgaNp4llmguKI-C3_iA\"",
+                "\"google-site-verification=A2WZWCNQHrGV_TWwKh6KHY90tY0SHZo_RnyMJoDaG0s\"",
+                "\"v=spf1 redirect=_spf.facebook.com\"",
+                "\"google-site-verification=wdH5DTJTc9AYNwVunSVFeK0hYDGUIEOGb-RReU6pJlY\"",
+                "\"zoom-domain-verification=4b2ef4e1-6dee-4483-9869-9bef353fd147\""
+            ]
+        },
+        "ports": [
+            {
+                "port": 80,
+                "state": "Confirmed",
+                "service": "HTTP/S",
+                "banner": "Status: 200 Server: Unknown"
+            },
+            {
+                "port": 135,
+                "state": "Unvalidated",
+                "service": "Unknown",
+                "banner": null
+            },
+            {
+                "port": 443,
+                "state": "Confirmed",
+                "service": "HTTP/S",
+                "banner": "Status: 200 Server: Unknown"
+            }
+        ],
+        "web": [
+            {
+                "url": "http://facebook.com:80",
+                "scheme": "http",
+                "headers": {
+                    "Vary": "Accept-Encoding",
+                    "Content-Encoding": "zstd",
+                    "Set-Cookie": "fr=0lgSDxQj52bqWTDSM..Bpii6X..AAA.0.0.Bpii6X.AWfxna5tMM3dbEm6ZUhUBbUnigw; expires=Sun, 10-May-2026 18:59:35 GMT; Max-Age=7776000; path=/; domain=.facebook.com; secure; httponly, sb=ly6Kabo4hQsM3ku31KqAt8vJ; expires=Tue, 16-Mar-2027 18:59:35 GMT; Max-Age=34560000; path=/; domain=.facebook.com; secure; httponly",
+                    "accept-ch-lifetime": "4838400",
+                    "accept-ch": "viewport-width,dpr,Sec-CH-Prefers-Color-Scheme,Sec-CH-UA-Full-Version-List,Sec-CH-UA-Platform-Version,Sec-CH-UA-Model",
+                    "reporting-endpoints": "coop_report=\"https://www.facebook.com/browser_reporting/coop/?minimize=0\", default=\"https://www.facebook.com/ajax/browser_error_reports/?device_level=unknown&brsid=7604942147592413639&cpp=C3&cv=1033140046&st=1770663575057\", permissions_policy=\"https://www.facebook.com/ajax/browser_error_reports/\"",
+                    "report-to": "{\"max_age\":2592000,\"endpoints\":[{\"url\":\"https:\\/\\/www.facebook.com\\/browser_reporting\\/coop\\/?minimize=0\"}],\"group\":\"coop_report\",\"include_subdomains\":true}, {\"max_age\":259200,\"endpoints\":[{\"url\":\"https:\\/\\/www.facebook.com\\/ajax\\/browser_error_reports\\/?device_level=unknown&brsid=7604942147592413639&cpp=C3&cv=1033140046&st=1770663575057\"}]}, {\"max_age\":21600,\"endpoints\":[{\"url\":\"https:\\/\\/www.facebook.com\\/ajax\\/browser_error_reports\\/\"}],\"group\":\"permissions_policy\"}",
+                    "content-security-policy": "default-src blob: 'self' https://*.fbsbx.com *.facebook.com *.fbcdn.net;script-src *.facebook.com *.fbcdn.net *.facebook.net 127.0.0.1:* 'nonce-zTo0BYlu' blob: 'self' connect.facebook.net 'unsafe-eval' https://*.google-analytics.com *.google.com;style-src *.fbcdn.net data: *.facebook.com 'unsafe-inline' https://fonts.googleapis.com;connect-src *.facebook.com facebook.com *.fbcdn.net *.facebook.net wss://*.facebook.com:* wss://*.whatsapp.com:* wss://*.fbcdn.net attachment.fbsbx.com ws://localhost:* blob: *.cdninstagram.com 'self' http://localhost:3103 wss://gateway.facebook.com wss://edge-chat.facebook.com wss://snaptu-d.facebook.com wss://kaios-d.facebook.com/ v.whatsapp.net *.fbsbx.com *.fb.com *.instagram.com https://*.google-analytics.com;font-src data: *.facebook.com *.fbcdn.net *.fbsbx.com https://fonts.gstatic.com;img-src *.fbcdn.net *.facebook.com data: https://*.fbsbx.com facebook.com *.cdninstagram.com fbsbx.com fbcdn.net connect.facebook.net blob: android-webview-video-poster: *.whatsapp.net *.fb.com *.oculuscdn.com *.tenor.co *.tenor.com *.giphy.com https://trustly.one/ https://*.trustly.one/ https://paywithmybank.com/ https://*.paywithmybank.com/ https://www.googleadservices.com https://googleads.g.doubleclick.net https://*.google-analytics.com;media-src *.cdninstagram.com blob: *.fbcdn.net *.fbsbx.com www.facebook.com *.facebook.com data: *.tenor.co *.tenor.com https://*.giphy.com;child-src data: blob: 'self' https://*.fbsbx.com *.facebook.com *.fbcdn.net;frame-src *.facebook.com *.fbsbx.com fbsbx.com data: www.instagram.com *.fbcdn.net accounts.meta.com *.accounts.meta.com https://trustly.one/ https://*.trustly.one/ https://paywithmybank.com/ https://*.paywithmybank.com/ https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://td.doubleclick.net *.google.com *.doubleclick.net;manifest-src data: blob: 'self' https://*.fbsbx.com *.facebook.com *.fbcdn.net;object-src data: blob: 'self' https://*.fbsbx.com *.facebook.com *.fbcdn.net;worker-src blob: *.facebook.com data:;block-all-mixed-content;upgrade-insecure-requests;",
+                    "X-Frame-Options": "DENY",
+                    "document-policy": "force-load-at-top, include-js-call-stacks-in-crash-reports",
+                    "permissions-policy": "accelerometer=(), attribution-reporting=(self), autoplay=(), bluetooth=(), browsing-topics=(self), camera=(self \"https://www.fbsbx.com\"), ch-device-memory=(), ch-downlink=(), ch-dpr=(), ch-ect=(), ch-rtt=(), ch-save-data=(), ch-ua-arch=(), ch-ua-bitness=(), ch-viewport-height=(), ch-viewport-width=(), ch-width=(), clipboard-read=(self), clipboard-write=(self), compute-pressure=(), display-capture=(self), encrypted-media=(self), fullscreen=(self), gamepad=*, geolocation=(self), gyroscope=(), hid=(), idle-detection=(), interest-cohort=(self), keyboard-map=(), local-fonts=(), magnetometer=(), microphone=(self), midi=(), otp-credentials=(), payment=(), picture-in-picture=(self), private-state-token-issuance=(), publickey-credentials-get=(self), screen-wake-lock=(), serial=(), shared-storage=(), shared-storage-select-url=(), private-state-token-redemption=(), usb=(), unload=(self), window-management=(), xr-spatial-tracking=(self);report-to=\"permissions_policy\"",
+                    "cross-origin-resource-policy": "same-origin",
+                    "cross-origin-opener-policy": "unsafe-none;report-to=\"coop_report\"",
+                    "Pragma": "no-cache",
+                    "Cache-Control": "private, no-cache, no-store, must-revalidate",
+                    "Expires": "Sat, 01 Jan 2000 00:00:00 GMT",
+                    "X-Content-Type-Options": "nosniff",
+                    "X-XSS-Protection": "0",
+                    "origin-agent-cluster": "?1",
+                    "Strict-Transport-Security": "max-age=15552000; preload",
+                    "Content-Type": "text/html; charset=\"utf-8\"",
+                    "X-FB-Debug": "Cb+/9EwGyhM/pyKGc/tKBCVQ+kNdzNzTYHVKjBpLzn5M0C9oDFqUjT8kbHaYF00qwiy+kA9+FWvc+uGwjLf1Jw==",
+                    "Date": "Mon, 09 Feb 2026 18:59:35 GMT",
+                    "X-FB-Connection-Quality": "EXCELLENT; q=0.9, rtt=45, rtx=0, c=10, mss=1392, tbw=3482, tp=-1, tpl=-1, uplat=254, ullat=0",
+                    "Alt-Svc": "h3=\":443\"; ma=86400",
+                    "Transfer-Encoding": "chunked",
+                    "Connection": "keep-alive"
+                },
+                "missing_headers": [],
+                "ssl_info": null,
+                "status_code": 200,
+                "redirect_history": [
+                    301,
+                    301
+                ]
+            },
+            {
+                "url": "https://facebook.com:443",
+                "scheme": "https",
+                "headers": {
+                    "Vary": "Accept-Encoding",
+                    "Content-Encoding": "zstd",
+                    "Set-Cookie": "fr=0dVBDXFFlJslcq4HO..Bpii6X..AAA.0.0.Bpii6X.AWeWRf0mZYDAiG-W0EUQJxBBors; expires=Sun, 10-May-2026 18:59:35 GMT; Max-Age=7776000; path=/; domain=.facebook.com; secure; httponly, sb=ly6Kab8fhsF0krOOKt83aG5G; expires=Tue, 16-Mar-2027 18:59:35 GMT; Max-Age=34560000; path=/; domain=.facebook.com; secure; httponly",
+                    "accept-ch-lifetime": "4838400",
+                    "accept-ch": "viewport-width,dpr,Sec-CH-Prefers-Color-Scheme,Sec-CH-UA-Full-Version-List,Sec-CH-UA-Platform-Version,Sec-CH-UA-Model",
+                    "reporting-endpoints": "coop_report=\"https://www.facebook.com/browser_reporting/coop/?minimize=0\", default=\"https://www.facebook.com/ajax/browser_error_reports/?device_level=unknown&brsid=7604942147940988513&cpp=C3&cv=1033140046&st=1770663575768\", permissions_policy=\"https://www.facebook.com/ajax/browser_error_reports/\"",
+                    "report-to": "{\"max_age\":2592000,\"endpoints\":[{\"url\":\"https:\\/\\/www.facebook.com\\/browser_reporting\\/coop\\/?minimize=0\"}],\"group\":\"coop_report\",\"include_subdomains\":true}, {\"max_age\":259200,\"endpoints\":[{\"url\":\"https:\\/\\/www.facebook.com\\/ajax\\/browser_error_reports\\/?device_level=unknown&brsid=7604942147940988513&cpp=C3&cv=1033140046&st=1770663575768\"}]}, {\"max_age\":21600,\"endpoints\":[{\"url\":\"https:\\/\\/www.facebook.com\\/ajax\\/browser_error_reports\\/\"}],\"group\":\"permissions_policy\"}",
+                    "content-security-policy": "default-src blob: 'self' https://*.fbsbx.com *.facebook.com *.fbcdn.net;script-src *.facebook.com *.fbcdn.net *.facebook.net 127.0.0.1:* 'nonce-Ws5GKQV6' blob: 'self' connect.facebook.net 'unsafe-eval' https://*.google-analytics.com *.google.com;style-src *.fbcdn.net data: *.facebook.com 'unsafe-inline' https://fonts.googleapis.com;connect-src *.facebook.com facebook.com *.fbcdn.net *.facebook.net wss://*.facebook.com:* wss://*.whatsapp.com:* wss://*.fbcdn.net attachment.fbsbx.com ws://localhost:* blob: *.cdninstagram.com 'self' http://localhost:3103 wss://gateway.facebook.com wss://edge-chat.facebook.com wss://snaptu-d.facebook.com wss://kaios-d.facebook.com/ v.whatsapp.net *.fbsbx.com *.fb.com *.instagram.com https://*.google-analytics.com;font-src data: *.facebook.com *.fbcdn.net *.fbsbx.com https://fonts.gstatic.com;img-src *.fbcdn.net *.facebook.com data: https://*.fbsbx.com facebook.com *.cdninstagram.com fbsbx.com fbcdn.net connect.facebook.net blob: android-webview-video-poster: *.whatsapp.net *.fb.com *.oculuscdn.com *.tenor.co *.tenor.com *.giphy.com https://trustly.one/ https://*.trustly.one/ https://paywithmybank.com/ https://*.paywithmybank.com/ https://www.googleadservices.com https://googleads.g.doubleclick.net https://*.google-analytics.com;media-src *.cdninstagram.com blob: *.fbcdn.net *.fbsbx.com www.facebook.com *.facebook.com data: *.tenor.co *.tenor.com https://*.giphy.com;child-src data: blob: 'self' https://*.fbsbx.com *.facebook.com *.fbcdn.net;frame-src *.facebook.com *.fbsbx.com fbsbx.com data: www.instagram.com *.fbcdn.net accounts.meta.com *.accounts.meta.com https://trustly.one/ https://*.trustly.one/ https://paywithmybank.com/ https://*.paywithmybank.com/ https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://td.doubleclick.net *.google.com *.doubleclick.net;manifest-src data: blob: 'self' https://*.fbsbx.com *.facebook.com *.fbcdn.net;object-src data: blob: 'self' https://*.fbsbx.com *.facebook.com *.fbcdn.net;worker-src blob: *.facebook.com data:;block-all-mixed-content;upgrade-insecure-requests;",
+                    "X-Frame-Options": "DENY",
+                    "document-policy": "force-load-at-top, include-js-call-stacks-in-crash-reports",
+                    "permissions-policy": "accelerometer=(), attribution-reporting=(self), autoplay=(), bluetooth=(), browsing-topics=(self), camera=(self \"https://www.fbsbx.com\"), ch-device-memory=(), ch-downlink=(), ch-dpr=(), ch-ect=(), ch-rtt=(), ch-save-data=(), ch-ua-arch=(), ch-ua-bitness=(), ch-viewport-height=(), ch-viewport-width=(), ch-width=(), clipboard-read=(self), clipboard-write=(self), compute-pressure=(), display-capture=(self), encrypted-media=(self), fullscreen=(self), gamepad=*, geolocation=(self), gyroscope=(), hid=(), idle-detection=(), interest-cohort=(self), keyboard-map=(), local-fonts=(), magnetometer=(), microphone=(self), midi=(), otp-credentials=(), payment=(), picture-in-picture=(self), private-state-token-issuance=(), publickey-credentials-get=(self), screen-wake-lock=(), serial=(), shared-storage=(), shared-storage-select-url=(), private-state-token-redemption=(), usb=(), unload=(self), window-management=(), xr-spatial-tracking=(self);report-to=\"permissions_policy\"",
+                    "cross-origin-resource-policy": "same-origin",
+                    "cross-origin-opener-policy": "unsafe-none",
+                    "Pragma": "no-cache",
+                    "Cache-Control": "private, no-cache, no-store, must-revalidate",
+                    "Expires": "Sat, 01 Jan 2000 00:00:00 GMT",
+                    "X-Content-Type-Options": "nosniff",
+                    "X-XSS-Protection": "0",
+                    "origin-agent-cluster": "?1",
+                    "Strict-Transport-Security": "max-age=15552000; preload",
+                    "Content-Type": "text/html; charset=\"utf-8\"",
+                    "X-FB-Debug": "NJ/iP7BbdTy+AUiXH279CUuGSOfsrWHQWM6zGEeszpLhsSpObLglyLqx6GK35bobsrI6emMjRp/BdrzPqCCF3A==",
+                    "Date": "Mon, 09 Feb 2026 18:59:35 GMT",
+                    "X-FB-Connection-Quality": "GOOD; q=0.7, rtt=54, rtx=0, c=10, mss=1392, tbw=3481, tp=-1, tpl=-1, uplat=281, ullat=0",
+                    "Alt-Svc": "h3=\":443\"; ma=86400",
+                    "Transfer-Encoding": "chunked",
+                    "Connection": "keep-alive"
+                },
+                "missing_headers": [],
+                "ssl_info": {
+                    "version": "TLSv1.3",
+                    "cipher": [
+                        "TLS_CHACHA20_POLY1305_SHA256",
+                        "TLSv1.3",
+                        256
+                    ]
+                },
+                "status_code": 200,
+                "redirect_history": [
+                    301
+                ]
+            }
+        ],
+        "risk": {
+            "score": 10,
+            "level": "Low",
+            "reasons": [
+                "Unvalidated Reachable Port: 135 (Potential FP)"
+            ]
+        }
+    },
+    {
+        "target": "youtube.com",
+        "type": "domain",
+        "ip": "172.217.18.110",
+        "context": "Shared Infrastructure",
+        "dns": {
+            "A": [
+                "142.251.209.110"
+            ],
+            "AAAA": [
+                "2a00:1450:4006:818::200e"
+            ],
+            "MX": [
+                "0 smtp.google.com."
+            ],
+            "NS": [
+                "ns2.google.com.",
+                "ns3.google.com.",
+                "ns4.google.com.",
+                "ns1.google.com."
+            ],
+            "TXT": [
+                "\"google-site-verification=QtQWEwHWM8tHiJ4s-jJWzEQrD_fF3luPnpzNDH-Nw-w\"",
+                "\"v=spf1 include:google.com mx -all\"",
+                "\"facebook-domain-verification=64jdes7le4h7e7lfpi22rijygx58j1\""
+            ]
+        },
+        "ports": [
+            {
+                "port": 80,
+                "state": "Confirmed",
+                "service": "HTTP/S",
+                "banner": "Status: 200 Server: ESF"
+            },
+            {
+                "port": 443,
+                "state": "Confirmed",
+                "service": "HTTP/S",
+                "banner": "Status: 200 Server: ESF"
+            }
+        ],
+        "web": [
+            {
+                "url": "http://youtube.com:80",
+                "scheme": "http",
+                "headers": {
+                    "Content-Type": "text/html; charset=utf-8",
+                    "X-Content-Type-Options": "nosniff",
+                    "Cache-Control": "no-cache, no-store, max-age=0, must-revalidate",
+                    "Pragma": "no-cache",
+                    "Expires": "Mon, 01 Jan 1990 00:00:00 GMT",
+                    "Date": "Mon, 09 Feb 2026 18:59:53 GMT",
+                    "Strict-Transport-Security": "max-age=31536000",
+                    "X-Frame-Options": "SAMEORIGIN",
+                    "Report-To": "{\"group\":\"youtube_main\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/youtube_main\"}]}",
+                    "Origin-Trial": "AmhMBR6zCLzDDxpW+HfpP67BqwIknWnyMOXOQGfzYswFmJe+fgaI6XZgAzcxOrzNtP7hEDsOo1jdjFnVr2IdxQ4AAAB4eyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJXZWJWaWV3WFJlcXVlc3RlZFdpdGhEZXByZWNhdGlvbiIsImV4cGlyeSI6MTc1ODA2NzE5OSwiaXNTdWJkb21haW4iOnRydWV9, AiDEBptUfVeO93q48VdVMe/ubupazdAl8AaHP+NBzdnW8quUcHdzJUyGSfrmtpKJu7EOvwRp9ug2rEo3XU+WMAMAAAB2eyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJEZXZpY2VCb3VuZFNlc3Npb25DcmVkZW50aWFsczIiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlfQ==",
+                    "Content-Security-Policy-Report-Only": "report-uri https://csp.withgoogle.com/csp/youtube_main/strict;base-uri 'self';object-src 'none';script-src 'nonce-LPlekDApcNWDflnB7ZSheA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval'",
+                    "Permissions-Policy": "ch-ua-arch=*, ch-ua-bitness=*, ch-ua-full-version=*, ch-ua-full-version-list=*, ch-ua-model=*, ch-ua-wow64=*, ch-ua-form-factors=*, ch-ua-platform=*, ch-ua-platform-version=*",
+                    "Content-Security-Policy": "require-trusted-types-for 'script'",
+                    "Cross-Origin-Opener-Policy": "same-origin-allow-popups; report-to=\"youtube_main\"",
+                    "Accept-CH": "Sec-CH-Viewport-Width, Sec-CH-DPR, Device-Memory",
+                    "Vary": "Sec-CH-Viewport-Width, Sec-CH-DPR, Device-Memory",
+                    "reporting-endpoints": "default=\"/web-reports?context=eJwNz3tMlXUcx3Ef31PZOXDO8zy_3zecuKWIeT3sCEOn5pam6NxIVjovWAQI6rJDHR6O4qy1puBtXuYlSWhBLFARN90shnRZbkiR3DSRydrwNgfLWauYpfX74_Xf97O9v76-MSkrItbGaVFrWWeJdTDTs_760rPOt3jW8KSYlZMcs07djFnbft1hfWavG71jwrrRLRt8FBX5-LPSx5M7Psoe-8iZ5ad3pZ_h1_xcrvfTctHPwEM_GaXxPMpOoLUygbzBBGavDtDQHCC7LcBR47dnAeYuChIrDOKPBfl0X5A5nwSJqwmS-GOQ8sEgrSk287Ns4t626Tltc-dvmzeVw6EMh6o1DgO5DlmbHXbtcthtLDnk8O1Zh6QmB3XDYeIjh8ERh50LXPozXf5b6ZKV4_Kw2GXRdZdXOl0md7ss7HGZesvFvu0yfsQlbpwia4KRpDj3okIlK15NUYQyFCOrFL5ixTFjT1Rx_yPF4grF-hOKnfUKGhXtxpVLivSriu9_UmT2KaYOKY7_rvj3H0V2osZarknepMn3NGuPaD6s1HxjNH2u-fkLTY_RVafpNU42agp-0LS1aYaNs-2aSIemuUsz1K1p6NO826-ZcU9z7ImmepQw0RZuamHpC8KU8UJnklAxRSh5SXh9lnDN-GO20BESasJC2Txh8RtC-VvC6XeEKxEhNSrElwgve0JVTGgtE1Z9IGw0PjbOlAuRvUK10b3fbA8I6YeFZYZ1QnhurKgWrtaaXZ3wrF64cE5oM24ZVY1Cc5Nw_5Iw8ythyzVhbLvgXRcedAp1PcLRXtNqTP9FeP-2uTe-7jd9Ru2Aab9rfhoSNgwLeSNC4KngxsedGWjoGGufqmj8zkoOlRWXeqX5hanbC_NDRdHiiBcqjGwKFUS3elsL8rblpoXT5obTwump4fm574X_B2nw6oY\"",
+                    "document-policy": "include-js-call-stacks-in-crash-reports",
+                    "P3P": "CP=\"This is not a P3P policy! See http://support.google.com/accounts/answer/151657?hl=ar for more info.\"",
+                    "Content-Encoding": "gzip",
+                    "Server": "ESF",
+                    "X-XSS-Protection": "0",
+                    "Set-Cookie": "GPS=1; Domain=.youtube.com; Expires=Mon, 09-Feb-2026 19:29:53 GMT; Path=/; Secure; HttpOnly, YSC=XzwGM75sQq4; Domain=.youtube.com; Path=/; Secure; HttpOnly; SameSite=none, __Secure-YEC=; Domain=.youtube.com; Expires=Tue, 16-May-2023 18:59:53 GMT; Path=/; Secure; HttpOnly; SameSite=lax, VISITOR_INFO1_LIVE=XtwXqX9aqS4; Domain=.youtube.com; Expires=Sat, 08-Aug-2026 18:59:53 GMT; Path=/; Secure; HttpOnly; SameSite=none, VISITOR_PRIVACY_METADATA=CgJUThIEGgAgXA%3D%3D; Domain=.youtube.com; Expires=Sat, 08-Aug-2026 18:59:53 GMT; Path=/; Secure; HttpOnly; SameSite=none, __Secure-ROLLOUT_TOKEN=COHPg-ne_6zVvQEQ66n_84vNkgMY66n_84vNkgM%3D; Domain=youtube.com; Expires=Sat, 08-Aug-2026 18:59:53 GMT; Path=/; Secure; HttpOnly; SameSite=none; Partitioned",
+                    "Alt-Svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+                    "Transfer-Encoding": "chunked"
+                },
+                "missing_headers": [],
+                "ssl_info": null,
+                "status_code": 200,
+                "redirect_history": [
+                    301,
+                    301
+                ]
+            },
+            {
+                "url": "https://youtube.com:443",
+                "scheme": "https",
+                "headers": {
+                    "Content-Type": "text/html; charset=utf-8",
+                    "X-Content-Type-Options": "nosniff",
+                    "Cache-Control": "no-cache, no-store, max-age=0, must-revalidate",
+                    "Pragma": "no-cache",
+                    "Expires": "Mon, 01 Jan 1990 00:00:00 GMT",
+                    "Date": "Mon, 09 Feb 2026 18:59:54 GMT",
+                    "X-Frame-Options": "SAMEORIGIN",
+                    "Strict-Transport-Security": "max-age=31536000",
+                    "Origin-Trial": "AmhMBR6zCLzDDxpW+HfpP67BqwIknWnyMOXOQGfzYswFmJe+fgaI6XZgAzcxOrzNtP7hEDsOo1jdjFnVr2IdxQ4AAAB4eyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJXZWJWaWV3WFJlcXVlc3RlZFdpdGhEZXByZWNhdGlvbiIsImV4cGlyeSI6MTc1ODA2NzE5OSwiaXNTdWJkb21haW4iOnRydWV9, AiDEBptUfVeO93q48VdVMe/ubupazdAl8AaHP+NBzdnW8quUcHdzJUyGSfrmtpKJu7EOvwRp9ug2rEo3XU+WMAMAAAB2eyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJEZXZpY2VCb3VuZFNlc3Npb25DcmVkZW50aWFsczIiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlfQ==",
+                    "Content-Security-Policy-Report-Only": "report-uri https://csp.withgoogle.com/csp/youtube_main/strict;base-uri 'self';object-src 'none';script-src 'nonce-mimLGKDZ2G51uSW_4k10ig' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval'",
+                    "Permissions-Policy": "ch-ua-arch=*, ch-ua-bitness=*, ch-ua-full-version=*, ch-ua-full-version-list=*, ch-ua-model=*, ch-ua-wow64=*, ch-ua-form-factors=*, ch-ua-platform=*, ch-ua-platform-version=*",
+                    "Cross-Origin-Opener-Policy": "same-origin-allow-popups; report-to=\"youtube_main\"",
+                    "Content-Security-Policy": "require-trusted-types-for 'script'",
+                    "Report-To": "{\"group\":\"youtube_main\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/youtube_main\"}]}",
+                    "Accept-CH": "Sec-CH-Viewport-Width, Sec-CH-DPR, Device-Memory",
+                    "Vary": "Sec-CH-Viewport-Width, Sec-CH-DPR, Device-Memory",
+                    "reporting-endpoints": "default=\"/web-reports?context=eJwNzn1IlWccxvE9fWm58-R5zvPc969Cg21mRdSRk2YxIkbbciNmCW0g6TJfKzKN4_GU0UbspdYabbHcsuzdTVOTWBCZuTGKzLJM7VWSwt4IrWhjJWvN3X98_rkuuLh8t0cmflBiZU8OW_M6y6xv0yLWhg8j1rNfItbhlog1-EbUykqIWjuuRK3iW2utPYHMEWvjMke0LPZRVOTj7yofT2_6qHjiI2uqTfEMm575NoMLbI7V2rT8atP3wCa1fDQPM2JprYoltz-WaR_5qWv2k9HmZ5vx-KWfmXMcooUOdtRh52aH6T85xOx3GHvOYXO_Q2tigJilAbp3Bbj5PMBrwwE-US5bU12qP3bpy3FJX-ayfr3Ll8Y7W11-r3eJb3JRl13GP3TpH3LpTfMYnu-RnuXxoNRjzkWPtzs93uzymN3tMfGah3PDY9yQR8woRXqcotJIj1c0vK5QCYp3ExXBVMXQQoWvVPGD8VVYcW-DYu4mRXalYl2tgkZFu3HyqCLltOKP84q064qJA4rtfyr-fWFyrckYq7He1_iNhAJNXkST-b3msyrNb0bTPs2Fg5pu41KNpsf4sVGTf0rT1qYZNOrbNSUdmuZLmoEuTd11zapezZS7mu1PNUn_aXa_IowPCFe08N4YYcI4oTNe2DRBKJsknJkq_DVN6AgK-0NCxSxh7iJh4xIhKSzYZUJ1VGitEBZ-KmQbnxuHNgqrvjad0fWNybYIKd8J8wyrUhg2CnYIpw8IC2qEhp-Fl7VCU4PQZlwzqhuF5ibBf0S4d1RYflYY1S7c7xRquoVtPcLkq8LqG8IJ43ivcNLYd0dYOSAsHjSfHglxj4Wi50LukNn6R_DsmPq-uo5XA7e_2LsoIVhRWh4pzytMWlOYFywKl5ZEgoUlBcH88IrIivzc4pzkUPLMUHIoJSn0Vs7q0P-3m-uo\"",
+                    "document-policy": "include-js-call-stacks-in-crash-reports",
+                    "P3P": "CP=\"This is not a P3P policy! See http://support.google.com/accounts/answer/151657?hl=ar for more info.\"",
+                    "Content-Encoding": "gzip",
+                    "Server": "ESF",
+                    "X-XSS-Protection": "0",
+                    "Set-Cookie": "GPS=1; Domain=.youtube.com; Expires=Mon, 09-Feb-2026 19:29:54 GMT; Path=/; Secure; HttpOnly, YSC=omH_aY4UhTQ; Domain=.youtube.com; Path=/; Secure; HttpOnly; SameSite=none, __Secure-ROLLOUT_TOKEN=CIv0zqDYpJP6ShCMoK70i82SAxiMoK70i82SAw%3D%3D; Domain=youtube.com; Expires=Sat, 08-Aug-2026 18:59:54 GMT; Path=/; Secure; HttpOnly; SameSite=none; Partitioned, __Secure-YEC=; Domain=.youtube.com; Expires=Tue, 16-May-2023 18:59:54 GMT; Path=/; Secure; HttpOnly; SameSite=lax, VISITOR_INFO1_LIVE=fwj2DSbHCRU; Domain=.youtube.com; Expires=Sat, 08-Aug-2026 18:59:54 GMT; Path=/; Secure; HttpOnly; SameSite=none, VISITOR_PRIVACY_METADATA=CgJUThIEGgAgEw%3D%3D; Domain=.youtube.com; Expires=Sat, 08-Aug-2026 18:59:54 GMT; Path=/; Secure; HttpOnly; SameSite=none",
+                    "Alt-Svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+                    "Transfer-Encoding": "chunked"
+                },
+                "missing_headers": [],
+                "ssl_info": {
+                    "version": "TLSv1.3",
+                    "cipher": [
+                        "TLS_AES_256_GCM_SHA384",
+                        "TLSv1.3",
+                        256
+                    ]
+                },
+                "status_code": 200,
+                "redirect_history": [
+                    301
+                ]
+            }
+        ],
+        "risk": {
+            "score": 10,
+            "level": "Low",
+            "reasons": []
+        }
+    },
+    {
+        "target": "tayara.tn",
+        "type": "domain",
+        "ip": "172.67.69.57",
+        "context": "Shared Infrastructure",
+        "dns": {
+            "A": [
+                "104.26.8.98",
+                "104.26.9.98",
+                "172.67.69.57"
+            ],
+            "AAAA": [
+                "2606:4700:20::ac43:4539",
+                "2606:4700:20::681a:962",
+                "2606:4700:20::681a:862"
+            ],
+            "MX": [
+                "5 alt2.aspmx.l.google.com.",
+                "10 alt4.aspmx.l.google.com.",
+                "1 aspmx.l.google.com.",
+                "5 alt1.aspmx.l.google.com.",
+                "10 alt3.aspmx.l.google.com."
+            ],
+            "NS": [
+                "isla.ns.cloudflare.com.",
+                "hans.ns.cloudflare.com."
+            ],
+            "TXT": [
+                "\"google-site-verification=dccS056MW4kItZMjGwE_L_n0_zMDrkyFVQjmDUPsbBw\"",
+                "\"google-site-verification=80pbHlgFZRTWW8iT5fGWyFMmjYaDj2v5a_jHCHGosc8\"",
+                "\"google-site-verification=i8ue0P3XXdq7XT6Yhiy7oDISw85EXVI_oUtB2b2LqV4\""
+            ]
+        },
+        "ports": [
+            {
+                "port": 80,
+                "state": "Confirmed",
+                "service": "HTTP/S",
+                "banner": "Status: 200 Server: cloudflare"
+            },
+            {
+                "port": 443,
+                "state": "Confirmed",
+                "service": "HTTP/S",
+                "banner": "Status: 200 Server: cloudflare"
+            },
+            {
+                "port": 5900,
+                "state": "Unvalidated",
+                "service": "Unknown",
+                "banner": null
+            },
+            {
+                "port": 6379,
+                "state": "Unvalidated",
+                "service": "Unknown",
+                "banner": null
+            },
+            {
+                "port": 8080,
+                "state": "Unvalidated",
+                "service": "Unknown",
+                "banner": null
+            },
+            {
+                "port": 8443,
+                "state": "Confirmed",
+                "service": "HTTP/S",
+                "banner": "Status: 521 Server: cloudflare"
+            }
+        ],
+        "web": [
+            {
+                "url": "http://tayara.tn:80",
+                "scheme": "http",
+                "headers": {
+                    "Date": "Mon, 09 Feb 2026 19:00:11 GMT",
+                    "Content-Type": "text/html; charset=utf-8",
+                    "Transfer-Encoding": "chunked",
+                    "Connection": "keep-alive",
+                    "Strict-Transport-Security": "max-age=0; includeSubDomains; preload",
+                    "Cache-Control": "private, max-age=14400, must-revalidate",
+                    "vary": "Accept-Encoding",
+                    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=CtkqQmSWquOxCGgIjBxgyZ1FfqVTH7zrBUWLQDEGYeRMSKIObk7Frb3aLzTeds2Jdq1pRjQG7HlfOLsM4y1hC2%2F6EkT7sDqxOdIBqA%3D%3D\"}]}",
+                    "x-envoy-upstream-service-time": "3186",
+                    "Server": "cloudflare",
+                    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+                    "Age": "201",
+                    "cf-cache-status": "HIT",
+                    "Content-Encoding": "gzip",
+                    "CF-RAY": "9cb59bb4ba077894-MRS"
+                },
+                "missing_headers": [
+                    "Content-Security-Policy",
+                    "X-Frame-Options",
+                    "X-Content-Type-Options",
+                    "X-XSS-Protection"
+                ],
+                "ssl_info": null,
+                "status_code": 200,
+                "redirect_history": [
+                    301,
+                    301
+                ]
+            },
+            {
+                "url": "https://tayara.tn:443",
+                "scheme": "https",
+                "headers": {
+                    "Date": "Mon, 09 Feb 2026 19:00:12 GMT",
+                    "Content-Type": "text/html; charset=utf-8",
+                    "Transfer-Encoding": "chunked",
+                    "Connection": "keep-alive",
+                    "Strict-Transport-Security": "max-age=0; includeSubDomains; preload",
+                    "Cache-Control": "private, max-age=14400, must-revalidate",
+                    "vary": "Accept-Encoding",
+                    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=NYgFAmCw1PXwJ40FkrBEHZOzod6aBGCXyUfH4GEJEeUROq6yeGydqqmAi7n8lw4GxYp1%2BpbupW%2BUBqW86zAudTSCR%2BLDiA044mFQlA%3D%3D\"}]}",
+                    "x-envoy-upstream-service-time": "3186",
+                    "Server": "cloudflare",
+                    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+                    "Age": "201",
+                    "cf-cache-status": "HIT",
+                    "Content-Encoding": "gzip",
+                    "CF-RAY": "9cb59bb7a8408df0-MRS"
+                },
+                "missing_headers": [
+                    "Content-Security-Policy",
+                    "X-Frame-Options",
+                    "X-Content-Type-Options",
+                    "X-XSS-Protection"
+                ],
+                "ssl_info": {
+                    "version": "TLSv1.3",
+                    "cipher": [
+                        "TLS_AES_256_GCM_SHA384",
+                        "TLSv1.3",
+                        256
+                    ]
+                },
+                "status_code": 200,
+                "redirect_history": [
+                    301
+                ]
+            },
+            {
+                "url": "http://tayara.tn:8080",
+                "scheme": "http",
+                "headers": {},
+                "missing_headers": [],
+                "ssl_info": null,
+                "status_code": null,
+                "redirect_history": []
+            },
+            {
+                "url": "https://tayara.tn:8443",
+                "scheme": "https",
+                "headers": {
+                    "Date": "Mon, 09 Feb 2026 19:00:13 GMT",
+                    "Content-Type": "text/html; charset=UTF-8",
+                    "Content-Length": "6960",
+                    "Connection": "keep-alive",
+                    "Cache-Control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+                    "Expires": "Thu, 01 Jan 1970 00:00:01 GMT",
+                    "Referrer-Policy": "same-origin",
+                    "X-Frame-Options": "SAMEORIGIN",
+                    "Server": "cloudflare",
+                    "CF-RAY": "9cb59bbd4c55d881-MRS"
+                },
+                "missing_headers": [
+                    "Strict-Transport-Security",
+                    "Content-Security-Policy",
+                    "X-Content-Type-Options",
+                    "X-XSS-Protection"
+                ],
+                "ssl_info": {
+                    "version": "TLSv1.3",
+                    "cipher": [
+                        "TLS_AES_256_GCM_SHA384",
+                        "TLSv1.3",
+                        256
+                    ]
+                },
+                "status_code": 521,
+                "redirect_history": []
+            }
+        ],
+        "risk": {
+            "score": 39,
+            "level": "Medium",
+            "reasons": [
+                "Unvalidated Reachable Port: 5900 (Potential FP)",
+                "Unvalidated Reachable Port: 6379 (Potential FP)",
+                "Unvalidated Reachable Port: 8080 (Potential FP)",
+                "Missing 4 Security Headers (http://tayara.tn:80)",
+                "Missing 4 Security Headers (https://tayara.tn:443)",
+                "Missing 4 Security Headers (https://tayara.tn:8443)"
+            ]
+        }
+    }
+]
